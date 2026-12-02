@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://maxadis-domotique-eclairage.vercel.app/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,7 +13,7 @@
     </image:image>
     <image:image>
       <image:loc>https://maxadis-domotique-eclairage.vercel.app/assets/logo.jpg</image:loc>
-      <image:title>Logo officiel DomoLight Timer BT Max_Adis</image:title>
+      <image:title>Logo officiel DomoLight Timer Max_Adis</image:title>
     </image:image>
     <image:image>
       <image:loc>https://maxadis-domotique-eclairage.vercel.app/assets/composants.png</image:loc>

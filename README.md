@@ -200,7 +200,7 @@ void loop() {
 ### Arborescence du Dépôt
 
 ```text
-📁 CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE/
+📁 Maison intelligente à etage/
 ├── 📁 assets/                 # Logo, schémas & photos de la maison à étage
 ├── 📁 docs/                   # Rapport PDF officiel & cahier des charges
 │   └── 📄 Rapport_Projet_Centrale_Domotique_Eclairage_Minuterie.pdf
