@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/logo.jpg" alt="Logo DomoLight Timer BT" width="160px" style="border-radius: 20px; box-shadow: 0 8px 20px rgba(0, 114, 206, 0.2);">
+  <img src="assets/logo.jpg" alt="Logo DomoLight Timer" width="160px" style="border-radius: 20px; box-shadow: 0 8px 20px rgba(110, 0, 0, 0.22);">
   <br/><br/>
   <h1>CENTRALE DOMOTIQUE D'ÉCLAIRAGE AVEC FONCTION MINUTERIE TEMPORISÉE</h1>
   <h3>Maison intelligente à étage (éclairage intérieur sur deux niveaux) pilotée via Bluetooth</h3>
@@ -8,13 +8,13 @@
     <em>Formation Professionnelle Max_Adis 2026 · Porto-Novo, Bénin</em>
   </p>
   <p>
-    <a href="https://maxadis-domotique-eclairage.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Site_Web_Live-maxadis--domotique--eclairage.vercel.app-0072CE?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Web Live Vercel"></a>
+    <a href="https://maxadis-domotique-eclairage.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Site_Web_Live-maxadis--domotique--eclairage.vercel.app-6E0000?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Web Live Vercel"></a>
     <a href="docs/Rapport_Projet_Centrale_Domotique_Eclairage_Minuterie.pdf"><img src="https://img.shields.io/badge/Rapport_Officiel_PDF-1.6_Mo-F97316?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Télécharger Rapport PDF"></a>
   </p>
   <p>
-    <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Plateforme-Arduino_Uno-0072CE.svg?style=flat-square" alt="Platform"></a>
+    <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Plateforme-Arduino_Uno-6E0000.svg?style=flat-square" alt="Platform"></a>
     <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Actionneurs-2x_Relais_&_Lampes_220V-F97316.svg?style=flat-square" alt="Relays"></a>
-    <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Liaison-Bluetooth_HC--05_/_HC--06-38BDF8.svg?style=flat-square" alt="Bluetooth"></a>
+    <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Liaison-Bluetooth_HC--05_/_HC--06-991B1B.svg?style=flat-square" alt="Bluetooth"></a>
     <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/App_Mobile-MIT_App_Inventor-E83524.svg?style=flat-square" alt="App Inventor"></a>
     <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Statut-Terminé_&_Validé-success.svg?style=flat-square" alt="Status"></a>
   </p>
