@@ -1,14 +1,14 @@
 <div align="center">
-  <img src="assets/logo.jpg" alt="Logo DomoLight Timer" width="160px" style="border-radius: 20px; box-shadow: 0 8px 20px rgba(110, 0, 0, 0.22);">
+  <img src="assets/logo.jpg" alt="Logo DomoLight Timer" width="120px" style="border-radius: 18px; border: 2px solid #6E0000; box-shadow: 0 8px 20px rgba(110, 0, 0, 0.22);">
   <br/><br/>
-  <h1>CENTRALE DOMOTIQUE D'ÉCLAIRAGE AVEC FONCTION MINUTERIE TEMPORISÉE</h1>
-  <h3>Maison intelligente à étage (éclairage intérieur sur deux niveaux) pilotée via Bluetooth</h3>
+  <p><strong>DOMOLIGHT TIMER</strong> · <em>Maison à Étage · Formation Max_Adis 2026</em></p>
+  <h1>Centrale Domotique d'Éclairage avec Minuterie Temporisée</h1>
   <p>
-    <strong>Projet n°12 : HOUNMENOU Martial · AGBANRIN Ishola · HOUANSOU Régis A.</strong><br/>
-    <em>Formation Professionnelle Max_Adis 2026 · Porto-Novo, Bénin</em>
+    Pilotage à distance via Bluetooth de l'éclairage intérieur d'une maquette de maison sur deux niveaux<br/>
+    (<strong>Rez-de-chaussée &amp; Étage</strong>) avec extinction automatique temporisée (10 secondes).
   </p>
   <p>
-    <a href="https://maxadis-domotique-eclairage.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Site_Web_Live-maxadis--domotique--eclairage.vercel.app-6E0000?style=for-the-badge&logo=vercel&logoColor=white" alt="Site Web Live Vercel"></a>
+    <a href="https://maxadis-domotique-eclairage.vercel.app/#simulateur" target="_blank"><img src="https://img.shields.io/badge/Simulateur_Maison_2_Niveaux-Ouvrir_en_Ligne-6E0000?style=for-the-badge&logo=vercel&logoColor=white" alt="Simulateur Live"></a>
     <a href="docs/Rapport_Projet_Centrale_Domotique_Eclairage_Minuterie.pdf"><img src="https://img.shields.io/badge/Rapport_Officiel_PDF-1.6_Mo-F97316?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Télécharger Rapport PDF"></a>
   </p>
   <p>
@@ -18,110 +18,120 @@
     <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/App_Mobile-MIT_App_Inventor-E83524.svg?style=flat-square" alt="App Inventor"></a>
     <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE"><img src="https://img.shields.io/badge/Statut-Terminé_&_Validé-success.svg?style=flat-square" alt="Status"></a>
   </p>
+  <br/>
+  <img src="assets/vu_exterieur.jpeg" alt="Maquette de la maison intelligente à étage sur deux niveaux" width="82%" style="border-radius: 18px; border: 2px solid #fecaca; box-shadow: 0 12px 30px rgba(110, 0, 0, 0.16);">
 </div>
 
-> 🌐 **Accéder au Site Web & Simulateur Interactif en Ligne :** [https://maxadis-domotique-eclairage.vercel.app/](https://maxadis-domotique-eclairage.vercel.app/)
+---
 
-<br/>
+## 1. Contexte, Problématique & Objectifs du Système
 
-## 1. Présentation Générale du Projet
+Aujourd'hui, la domotique est au cœur des maisons intelligentes. Elle vise à améliorer le confort des occupants, à renforcer la sécurité et surtout à réaliser d'importantes économies d'énergie électrique.
 
-Aujourd'hui, la domotique est au cœur de nos maisons intelligentes. Elle vise à améliorer notre confort, à renforcer la sécurité et surtout à réaliser des économies d'énergie substantielles.
+> **Problématique centrale :**  
+> *« Comment concevoir un système domotique simple, accessible et fiable, qui permette de piloter l'éclairage intérieur sur deux niveaux à distance via smartphone tout en intégrant une extinction automatique temporisée pour éviter le gaspillage ? »*
 
-C'est dans ce contexte que s'inscrit ce projet intitulé : **Centrale Domotique d'Éclairage avec Fonction Minuterie Temporisée**, intégré dans une **maquette de maison intelligente à étage (éclairage intérieur sur deux niveaux)**.
-
-Ce système permet à l'utilisateur de piloter à distance deux circuits d'éclairage 220V (Niveau 1 : Rez-de-chaussée & Niveau 2 : Étage supérieur) depuis son smartphone via **Bluetooth (HC-05 / HC-06)**, en mode manuel (**ON / OFF**) ou avec une fonction d'**extinction automatique temporisée (Minuterie de 10 secondes)**. Ainsi, plus besoin de se déplacer la nuit dans les escaliers pour éteindre ou de craindre d'oublier une lampe allumée en quittant une pièce.
-
-### Arborescence du Dépôt
-
-```text
-📁 CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE/
-├── 📁 assets/                 # Ressources multimédias, schémas & photos de la maison à étage
-├── 📁 docs/                   # Rapport PDF officiel & cahier des charges
-│   └── 📄 Rapport_Projet_Centrale_Domotique_Eclairage_Minuterie.pdf
-├── 📁 firmware/               # Code source embarqué Arduino (.ino)
-│   └── 📄 CODE_FINAL.ino
-├── 📄 .gitignore              # Fichiers ignorés standard
-├── 📄 index.html              # Site web vitrine & simulateur interactif (2 niveaux + minuteries)
-├── 📄 robots.txt              # Directives d'indexation pour robots Google/Bing
-├── 📄 sitemap.xml             # Plan de site XML pour indexation moteurs de recherche
-└── 📄 README.md               # Documentation technique complète
-```
+### Objectifs du Système
+* **Contrôle bi-zone indépendant :** Pilotage séparé du Rez-de-chaussée (Lampe 1) et de l'Étage (Lampe 2) en 220V.
+* **Minuterie temporisée (10s) :** Extinction automatique après un temps défini (commandes `T` et `U`) pour éliminer tout oubli.
+* **Fonctionnement 100 % local :** Liaison Bluetooth HC-05 / HC-06 opérationnelle sans aucune connexion Internet (portée ~10 m).
+* **Sécurité galvanique :** Isolation de la puissance 220V via deux modules relais commandés par l'Arduino Uno.
 
 ---
 
-## 2. Problématique du Projet
+## 2. Comment Fonctionne la Centrale Domotique ?
 
-L'éclairage représente une part importante de notre consommation électrique domestique et professionnelle. Cependant, nous avons tous déjà oublié une lampe allumée en quittant une pièce ou un étage, ou nous sommes levés la nuit uniquement pour aller éteindre un interrupteur.
+Le système s'articule autour de **3 phases** (Commande mobile, Transmission/Traitement Bluetooth-Arduino, Action sur les relais 220V) :
 
-Les installations électriques classiques nécessitent une action physique directe sur chaque interrupteur mural :
-* Gaspillage d'énergie électrique par oubli d'extinction ;
-* Inconfort lors des déplacements nocturnes entre le rez-de-chaussée et l'étage ;
-* Usure prématurée des ampoules laissées allumées inutilement ;
-* Absence de contrôle centralisé à distance.
-
-> **Question principale :**  
-> *« Comment concevoir un système domotique simple, accessible et fiable, qui permette de piloter l'éclairage intérieur d'une maison à étage à distance via smartphone et qui intègre une fonction d'extinction automatique temporisée pour éviter le gaspillage d'énergie ? »*
-
----
-
-## 3. Objectifs du Projet
-
-### Objectif Général
-Concevoir une centrale domotique d'éclairage intérieur pour une maison intelligente sur deux niveaux, contrôlable à distance par Bluetooth avec fonction de minuterie temporisée.
-
-### Objectifs Spécifiques
-* Concevoir une maison intelligente à étage (maquette sur deux niveaux) contrôlable à distance ;
-* Piloter indépendamment deux lampes 220V (Circuit 1 Rez-de-chaussée & Circuit 2 Étage) en mode ON/OFF ;
-* Intégrer une fonction de minuterie temporisée (10 secondes) avec extinction automatique sur chaque niveau ;
-* Offrir une interface mobile intuitive (*« Eclairage avec minuterie »*) et un simulateur web interactif ;
-* Fonctionner de manière 100 % autonome en réseau local Bluetooth (portée d'environ 10 mètres) sans dépendre d'une connexion Internet.
+| Étape | Phase | Description |
+| :---: | :--- | :--- |
+| **1** | **Connexion Smartphone** | L'utilisateur ouvre l'application Android *« Eclairage avec minuterie »* et s'appaire au module Bluetooth. |
+| **2** | **Émission de l'Ordre** | Chaque bouton de l'application envoie un caractère précis (`A`, `B`, `T` pour le Niveau 1 ; `C`, `D`, `U` pour le Niveau 2). |
+| **3** | **Réception Bluetooth** | Le module HC-05 / HC-06 reçoit l'octet sans fil et le transmet à l'Arduino Uno via `SoftwareSerial(10, 11)`. |
+| **4** | **Allumage / Extinction RDC** | Les trames `'A'` (`ON1`) et `'B'` (`OFF1`) commutent le **Relais 1 (Pin 2)** qui alimente l'éclairage du rez-de-chaussée. |
+| **5** | **Allumage / Extinction Étage** | Les trames `'C'` (`ON2`) et `'D'` (`OFF2`) commutent le **Relais 2 (Pin 3)** qui alimente l'éclairage de l'étage supérieur. |
+| **6** | **Minuteries Temporisées 10s** | Les trames `'T'` (`Minuterie 1`) et `'U'` (`Minuterie 2`) allument le niveau choisi pendant **10 secondes** puis coupent le relais. |
 
 ---
 
-## 4. Fonctionnement du Système
+## 3. Nomenclature Matérielle
 
-Le système repose sur **3 grandes phases** (Commande, Transmission/Traitement, Action) déclinées en étapes coordonnées :
-1. **Connexion Bluetooth :** L'utilisateur ouvre l'application Android *« Eclairage avec minuterie »* et se connecte au module Bluetooth HC-05 / HC-06.
-2. **Envoi d'un ordre :** L'utilisateur appuie sur l'un des 6 boutons de l'interface (`ON1`, `OFF1`, `Minuterie 1`, `ON2`, `OFF2`, `Minuterie 2`).
-3. **Transmission sans fil :** L'application transmet instantanément le caractère associé (`A`, `B`, `T`, `C`, `D` ou `U`) par liaison série Bluetooth (9600 bauds).
-4. **Réception & Décodage Arduino :** La carte **Arduino Uno** lit le caractère sur le port `SoftwareSerial(10, 11)`.
-5. **Commande Mode Manuel (ON/OFF) :**
-   * Caractère `A` (`ON1`) → Active le **Relais 1** (`LOW`) pour allumer la lampe du Rez-de-chaussée.
-   * Caractère `B` (`OFF1`) → Désactive le **Relais 1** (`HIGH`) pour éteindre la lampe du Rez-de-chaussée.
-   * Caractère `C` (`ON2`) → Active le **Relais 2** (`LOW`) pour allumer la lampe de l'Étage.
-   * Caractère `D` (`OFF2`) → Désactive le **Relais 2** (`HIGH`) pour éteindre la lampe de l'Étage.
-6. **Commande Mode Minuterie Temporisée (10 secondes) :**
-   * Caractère `T` (`Minuterie 1`) → Allume la Lampe 1 pendant exactement **10 secondes** (`10 000 ms`), puis coupe automatiquement le relais.
-   * Caractère `U` (`Minuterie 2`) → Allume la Lampe 2 pendant exactement **10 secondes** (`10 000 ms`), puis coupe automatiquement le relais.
-
----
-
-## 5. Liste des Matériels Utilisés et leur Rôle
-
-| Matériel | Quantité | Rôle & Fonction dans le Projet |
-| :--- | :---: | :--- |
-| **Carte Arduino Uno** | 1 | Microcontrôleur central qui décode les trames Bluetooth et pilote les relais et minuteries. |
-| **Module Bluetooth HC-05 / HC-06** | 1 | Assure la liaison sans fil (portée ~10 m) entre le smartphone Android et l'Arduino. |
-| **Modules Relais** | 2 | Interrupteurs électromécaniques isolés commandant les deux circuits 220V en toute sécurité. |
-| **Lampes LED 220V (1W)** | 2 | Éclairage intérieur des deux niveaux de la maquette (Rez-de-chaussée & Étage). |
-| **Douilles électriques** | 2 | Supports de raccordement sécurisé pour les deux ampoules 220V. |
-| **Breadboard (MB-102)** | 1 | Plaque d'essai permettant la distribution d'alimentation et le câblage sans soudure. |
-| **Fils de connexion (Jumpers)** | Lot | Assurent les liaisons logiques (5V, GND, RX/TX, D2, D3) et puissance. |
-| **Smartphone Android** | 1 | Exécute l'application *« Eclairage avec minuterie »* pour le contrôle à distance. |
+| Matériel | Rôle & Fonction dans le Projet |
+| :--- | :--- |
+| **Carte Arduino Uno** | Unité centrale qui décode les commandes Bluetooth et gère les relais ainsi que la temporisation de 10 secondes. |
+| **Module Bluetooth HC-05 / HC-06** | Assure la liaison série sans fil locale (portée ~10 m) entre le smartphone Android et l'Arduino. |
+| **Modules Relais (x2)** | Jouent le rôle d'interrupteurs commandés isolés pour commuter les deux lampes 220V en toute sécurité. |
+| **Lampes LED 220V (x2)** | Assurent l'éclairage intérieur du Niveau 1 (Rez-de-chaussée) et du Niveau 2 (Étage) de la maison. |
+| **Douilles électriques (x2)** | Supports de fixation et de raccordement secteur pour les deux lampes LED. |
+| **Breadboard (MB-102)** | Plaque d'essai sans soudure pour l'interconnexion des alimentations 5V/GND et des signaux de commande. |
+| **Fils de connexion (Jumpers)** | Assurent les liaisons électriques entre l'Arduino, le module Bluetooth et les modules relais. |
+| **Smartphone Android** | Interface utilisateur exécutant l'application *« Eclairage avec minuterie »* conçue sous MIT App Inventor. |
 
 <div align="center">
-  <img src="assets/composants.png" alt="Composants du projet" width="75%" style="border-radius: 12px; margin-top: 10px;">
+  <img src="assets/composants.png" alt="Photo réelle des matériels : Arduino Uno, breadboard, relais et lampes LED" width="70%" style="border-radius: 14px; border: 1px solid #e2e8f0;">
+  <br/><sub><em>Photo réelle des composants électroniques et des 2 lampes LED</em></sub>
 </div>
 
 ---
 
-## 6. Programmation & Code Source
+## 4. Les Étapes de Réalisation du Projet
 
-* **Langage utilisé :** C/C++ (Arduino IDE)
-* **Application mobile :** *Eclairage avec minuterie* développée avec **MIT App Inventor**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="assets/montage_breadboard.png" alt="Étape 1 : Montage électronique" width="100%" style="border-radius: 10px;">
+      </div>
+      <br/>
+      <strong>Étape 1 — Montage Électronique &amp; Câblage des 2 Lampes</strong><br/>
+      Interfaçage sur breadboard de la carte Arduino Uno avec le module Bluetooth (broches 10 et 11) et les deux modules relais (broches 2 et 3) commandant les deux douilles et lampes LED 220V.
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="assets/interface_mobile.png" alt="Étape 2 : Interface mobile" width="60%" style="border-radius: 10px;">
+      </div>
+      <br/>
+      <strong>Étape 2 — Création de l'Interface de l'Application</strong><br/>
+      Conception visuelle de l'application Android <em>« Eclairage avec minuterie »</em> : bouton d'appairage <em>« Connectez-vous ici »</em>, commandes <code>ON1</code> / <code>OFF1</code> / <code>Minuterie 1</code> pour le 1er niveau et <code>ON2</code> / <code>OFF2</code> / <code>Minuterie 2</code> pour l'étage.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="assets/mit_app_inventor_blocks.png" alt="Étape 3 : Blocs MIT App Inventor" width="100%" style="border-radius: 10px;">
+      </div>
+      <br/>
+      <strong>Étape 3 — Blocs MIT App Inventor &amp; Programmation C++</strong><br/>
+      Programmation événementielle des blocs <code>BluetoothClient1.SendText</code> envoyant les caractères <code>A</code>, <code>B</code>, <code>T</code>, <code>C</code>, <code>D</code>, <code>U</code> et codage sous Arduino IDE des relais et du timer de 10 secondes (<code>delay(10000)</code>).
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <img src="assets/maquette_vues_completes.png" alt="Étape 4 : Maquette finale" width="100%" style="border-radius: 10px;">
+      </div>
+      <br/>
+      <strong>Étape 4 — Finalisation de la Maison Intelligente à Étage</strong><br/>
+      Réalisation de la maquette architecturale sur deux niveaux (rez-de-chaussée et étage supérieur avec balcon gazonné, fenêtres vitrées et toiture tuilée) intégrant l'éclairage intérieur indépendant à chaque niveau.
+    </td>
+  </tr>
+</table>
 
-### Code Source Arduino ([`firmware/CODE_FINAL.ino`](firmware/CODE_FINAL.ino))
+---
+
+## 5. Jumeau Numérique Interactif & Protocole de Commande
+
+> 🌐 **Tester le simulateur interactif en direct (2 niveaux & minuteries 10s indépendantes) :**  
+> [https://maxadis-domotique-eclairage.vercel.app/#simulateur](https://maxadis-domotique-eclairage.vercel.app/#simulateur)
+
+| Zone / Niveau | Bouton Application | Trame Bluetooth | Action Relais Arduino |
+| :--- | :--- | :---: | :--- |
+| **Niveau 1 — Rez-de-Chaussée (Pin 2)** | `ON1` | `A` | Allume la Lampe 1 (`LOW`) |
+| **Niveau 1 — Rez-de-Chaussée (Pin 2)** | `OFF1` | `B` | Éteint la Lampe 1 (`HIGH`) |
+| **Niveau 1 — Rez-de-Chaussée (Pin 2)** | `Minuterie 1` | `T` | Allume la Lampe 1 pendant **10s** puis éteint |
+| **Niveau 2 — Étage Supérieur (Pin 3)** | `ON2` | `C` | Allume la Lampe 2 (`LOW`) |
+| **Niveau 2 — Étage Supérieur (Pin 3)** | `OFF2` | `D` | Éteint la Lampe 2 (`HIGH`) |
+| **Niveau 2 — Étage Supérieur (Pin 3)** | `Minuterie 2` | `U` | Allume la Lampe 2 pendant **10s** puis éteint |
+
+### Code Source Arduino (`firmware/CODE_FINAL`)
 
 ```cpp
 #include <SoftwareSerial.h>
@@ -166,17 +176,17 @@ void loop() {
       digitalWrite(relay2, HIGH);
     }
     if (recu1 == 'T') { // TIMER 10 secondes (Lampe 1)
-      digitalWrite(relay1, LOW);  // Allume le relais 1
+      digitalWrite(relay1, LOW);
       digitalWrite(relay2, HIGH);
-      delay(10000);               // Attend 10 secondes
-      digitalWrite(relay1, HIGH); // Éteint automatiquement
+      delay(10000);
+      digitalWrite(relay1, HIGH);
       digitalWrite(relay2, HIGH);
     }
     if (recu1 == 'U') { // TIMER 10 secondes (Lampe 2)
       digitalWrite(relay1, HIGH);
-      digitalWrite(relay2, LOW);  // Allume le relais 2
-      delay(10000);               // Attend 10 secondes
-      digitalWrite(relay1, HIGH); // Éteint automatiquement
+      digitalWrite(relay2, LOW);
+      delay(10000);
+      digitalWrite(relay1, HIGH);
       digitalWrite(relay2, HIGH);
     }
   }
@@ -187,111 +197,90 @@ void loop() {
 }
 ```
 
-### Application Mobile & Blocs MIT App Inventor
+### Arborescence du Dépôt
+
+```text
+📁 CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE/
+├── 📁 assets/                 # Logo, schémas & photos de la maison à étage
+├── 📁 docs/                   # Rapport PDF officiel & cahier des charges
+│   └── 📄 Rapport_Projet_Centrale_Domotique_Eclairage_Minuterie.pdf
+├── 📁 firmware/               # Code source embarqué Arduino
+│   └── 📄 CODE_FINAL
+├── 📄 .gitignore              # Fichiers ignorés standard
+├── 📄 index.html              # Site web vitrine & simulateur interactif
+├── 📄 robots.txt              # Directives d'indexation SEO
+├── 📄 sitemap.xml             # Plan de site XML
+└── 📄 README.md               # Documentation technique du projet
+```
+
+---
+
+## 6. Tests du Système et Validation Fonctionnelle
+
+Au cours des essais, la centrale domotique a commandé sans fil les deux charges électriques 220V (éclairage du rez-de-chaussée et de l'étage) à l'aide de l'application Android et du module Bluetooth. Chaque relais répond instantanément en mode **ON/OFF** ainsi qu'en mode **Minuterie temporisée de 10 secondes**, avec une portée sans fil validée sur une distance d'environ **10 mètres**.
+
+---
+
+## 7. Participants au Projet
+
+Projet conçu et réalisé par l'équipe du **Projet n°12 — Centrale Domotique d'Éclairage** :
+
+| **HM** — HOUNMENOU Martial | **AI** — AGBANRIN Ishola | **HR** — HOUANSOU Régis A. |
+| :---: | :---: | :---: |
+| **Système Embarqué & Code C++** | **Électronique & Intégration 220V** | **Application Mobile & Maquette** |
+| *Centre de Formation Max_Adis* | *Centre de Formation Max_Adis* | *Centre de Formation Max_Adis* |
+
+---
+
+## 8. Foire Aux Questions (FAQ)
+
+<details>
+<summary><strong>Qui a conçu et réalisé la Centrale Domotique d'Éclairage avec Fonction Minuterie Temporisée ?</strong></summary>
+<p>Ce système domotique et sa maquette de maison intelligente sur deux niveaux ont été entièrement conçus, câblés et programmés par <strong>HOUNMENOU Martial</strong>, <strong>AGBANRIN Ishola</strong> et <strong>HOUANSOU Régis A.</strong> (Projet n°12 — Édition 2026).</p>
+</details>
+
+<details>
+<summary><strong>Comment fonctionne la minuterie temporisée sur les deux étages de la maquette ?</strong></summary>
+<p>L'application Android <strong>« Eclairage avec minuterie »</strong> propose deux modes par niveau : un mode manuel (<code>ON1</code>/<code>OFF1</code> pour le rez-de-chaussée, <code>ON2</code>/<code>OFF2</code> pour l'étage) et un mode temporisé via les boutons <strong>Minuterie 1</strong> (trame <code>T</code>) et <strong>Minuterie 2</strong> (trame <code>U</code>) qui allument l'étage sélectionné pendant <strong>10 secondes</strong> avant de couper automatiquement le relais.</p>
+</details>
+
+<details>
+<summary><strong>Dans quel centre de formation ce projet a-t-il été développé ?</strong></summary>
+<p>Ce projet a été réalisé au <strong>Centre de Formation Professionnelle Max_Adis</strong> situé à <strong>Porto-Novo, Bénin</strong>, dans le cadre de la formation pratique en <strong>Systèmes Embarqués, Domotique, Électronique et Internet des Objets (IoT)</strong> — Édition 2026.</p>
+</details>
+
+<details>
+<summary><strong>Puis-je consulter le rapport PDF officiel et être accompagné pour un projet similaire ?</strong></summary>
+<p><strong>Oui, absolument !</strong> Vous pouvez télécharger le <a href="docs/Rapport_Projet_Centrale_Domotique_Eclairage_Minuterie.pdf">Rapport Officiel PDF du Projet</a> directement dans ce dépôt. Pour tout accompagnement en domotique, électronique ou systèmes embarqués, contactez le Centre <strong>Max_Adis</strong> par WhatsApp au <a href="https://wa.me/2290154116425">+229 01 54 11 64 25</a> ou par email à <a href="mailto:maxadisorg@gmail.com">maxadisorg@gmail.com</a>.</p>
+</details>
+
+---
+
+## 9. Support Technique & Contact
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Centre Max_Adis</strong><br/><br/>
+      Centre d'excellence et d'innovation pratique basé à Porto-Novo. Max_Adis forme aux technologies d'avenir : <strong>Domotique, Systèmes Embarqués, IoT, Robotique et Électronique</strong>.<br/><br/>
+      <em>« Crée et contrôle tes propres systèmes intelligents. »</em>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Besoin d'Aide ?</strong><br/><br/>
+      Vous réalisez un projet domotique similaire ou souhaitez concevoir une maquette intelligente sur mesure ?<br/><br/>
+      📧 <a href="mailto:maxadisorg@gmail.com">maxadisorg@gmail.com</a><br/>
+      📞 <a href="tel:+2290154116425">+229 01 54 11 64 25</a>
+    </td>
+    <td width="33%" valign="top">
+      <strong>Code Source &amp; Docs</strong><br/><br/>
+      Projet documenté et open-source : code Arduino (C++), blocs MIT App Inventor, photos de la maquette et rapport PDF.<br/><br/>
+      🔗 <a href="https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE">Dépôt GitHub Officiel</a>
+    </td>
+  </tr>
+</table>
+
 <div align="center">
-  <table border="0">
-    <tr>
-      <td align="center">
-        <img src="assets/interface_mobile.png" width="320px" style="border-radius: 12px;" alt="Interface mobile Eclairage avec minuterie"/>
-        <br/><strong>Interface « Eclairage avec minuterie »</strong>
-      </td>
-      <td align="center">
-        <img src="assets/mit_app_inventor_blocks.png" width="500px" style="border-radius: 12px;" alt="Blocs MIT App Inventor"/>
-        <br/><strong>Blocs logiques MIT App Inventor (Commandes A, B, T, C, D, U)</strong>
-      </td>
-    </tr>
-  </table>
+  <br/>
+  <sub><strong>Centrale Domotique d'Éclairage avec Fonction Minuterie Temporisée — Maison Intelligente à Étage</strong><br/>
+  HOUNMENOU Martial · AGBANRIN Ishola · HOUANSOU Régis A. · Édition 2026 · Centre de Formation Max_Adis · Porto-Novo, Bénin</sub>
 </div>
-
----
-
-## 7. Cas d'Utilisation
-
-La centrale domotique d'éclairage sur deux niveaux peut être déployée dans :
-* **Maisons d'habitation & Duplex :** Contrôle de l'éclairage du salon (RDC) et des chambres/couloirs (étage) depuis son lit, avec minuterie de 10 secondes pour traverser un couloir ou monter un escalier sans laisser la lumière allumée.
-* **Entreprises & Bureaux :** Extinction centralisée et temporisation des zones de passage (archives, salles de stockage).
-* **Boutiques & Commerces :** Pilotage à distance des enseignes ou vitrines et économie d'énergie électrique garantie.
-
----
-
-## 8. Étapes de Réalisation du Projet
-
-1. **Étape 1 : Montage électronique & câblage des 2 circuits 220V** (Interfaçage de l'Arduino Uno, de la breadboard, du module Bluetooth et des 2 relais reliés aux 2 douilles et ampoules LED).
-2. **Étape 2 : Création de l'interface de l'application mobile** (Design de l'écran d'accueil *« Eclairage avec minuterie »* avec bouton d'appairage Bluetooth, boutons `ON1`/`OFF1`, `Minuterie 1`, `ON2`/`OFF2` et `Minuterie 2`).
-3. **Étape 3 : Programmation des blocs MIT App Inventor & du code Arduino** (Association de chaque bouton aux trames `A`, `B`, `T`, `C`, `D`, `U` et implémentation de la temporisation de 10 000 ms).
-4. **Étape 4 : Fabrication et finalisation de la maquette de maison à étage** (Construction d'une maison sur deux niveaux avec toit rouge, balcon gazonné, fenêtres sur chaque étage et intégration interne des deux lampes).
-
-<div align="center">
-  <table border="0">
-    <tr>
-      <td align="center">
-        <img src="assets/montage_breadboard.png" width="380px" style="border-radius: 10px;" alt="Montage breadboard et lampes"/>
-        <br/><strong>Étape 1 : Montage Électronique & Lampes 220V</strong>
-      </td>
-      <td align="center">
-        <img src="assets/realisation_maquette.png" width="380px" style="border-radius: 10px;" alt="Maquette maison à étage"/>
-        <br/><strong>Étape 4 : Maquette de Maison Intelligente sur 2 Niveaux</strong>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 9. Tests du Système et Validation Fonctionnelle
-
-| Test Réalisé | Description & Comportement Observé | Résultat |
-| :--- | :--- | :--- |
-| **Appairage Bluetooth** | Connexion stable entre l'application Android et le module Bluetooth jusqu'à ~10 mètres | **Validé** |
-| **Commande Niveau 1 (RDC)** | Allumage immédiat sur `ON1` (trame `A`) et extinction sur `OFF1` (trame `B`) | **Validé** |
-| **Commande Niveau 2 (Étage)** | Allumage immédiat sur `ON2` (trame `C`) et extinction sur `OFF2` (trame `D`) | **Validé** |
-| **Minuterie Temporisée 1 (10s)** | La lampe 1 s'allume dès réception de `T` et s'éteint automatiquement après 10 secondes | **Validé** |
-| **Minuterie Temporisée 2 (10s)** | La lampe 2 s'allume dès réception de `U` et s'éteint automatiquement après 10 secondes | **Validé** |
-| **Isolation & Sécurité 220V** | Commutation franche des deux charges 220V via les relais sans échauffement | **Validé** |
-
----
-
-## 10. Présentation de la Maquette Finale (Maison Intelligente à Étage)
-
-<div align="center">
-  <img src="assets/maquette_vues_completes.png" alt="Vues complètes de la maquette de maison à étage" width="85%" style="border-radius: 14px; box-shadow: 0 8px 25px rgba(0,0,0,0.15);">
-</div>
-
----
-
-## 11. Conclusion, Difficultés et Perspectives
-
-### Difficultés Rencontrées et Résolues
-* Mise au point du code Arduino pour synchroniser les commandes des deux relais et les temporisations de 10 secondes (résolue grâce à l'accompagnement du formateur) ;
-* Intégration sécurisée des deux circuits d'éclairage 220V à l'intérieur des deux niveaux de la maquette.
-
-### Perspectives d'Évolution
-* Ajouter un **retour d'état en temps réel** sur l'application mobile pour connaître l'état de chaque lampe à tout moment ;
-* Rendre la **durée de la minuterie réglable** depuis l'application mobile (ex: 10s, 1 min, 5 min, 30 min) et utiliser `millis()` pour un décompte non-bloquant ;
-* Augmenter le **nombre de canaux** pour piloter davantage de pièces de la maison ;
-* Migrer vers un module **ESP32 (Wi-Fi + Bluetooth)** pour contrôler la maison à distance via Internet.
-
----
-
-## 12. Équipe du Projet & Mentions Légales
-
-Projet réalisé par l'équipe du **Projet n°12** :
-* **HOUNMENOU Martial** — Concepteur & Développeur Système Embarqué
-* **AGBANRIN Ishola** — Concepteur & Intégrateur Domotique
-* **HOUANSOU Régis A.** — Concepteur & Développeur Application Mobile
-
-* **Organisation & Mentorat :** Centre de formation **Max_Adis** (*« Crée et contrôle tes propres systèmes intelligents »*) — Édition 2026.
-* **Lieu :** Porto-Novo, Bénin.
-
----
-
-## 13. Contact, Support & Accompagnement de Projets
-
-Vous souhaitez concevoir ou réaliser un projet similaire en **domotique, IoT, systèmes embarqués ou électronique** ? Vous avez besoin d'une assistance technique ou d'un accompagnement sur-mesure pour vos prototypes et formations ?
-
-* **Email :** [maxadisorg@gmail.com](mailto:maxadisorg@gmail.com)
-* **Téléphone / WhatsApp :** [+229 01 54 11 64 25](tel:+2290154116425)
-* **Organisation GitHub :** [https://github.com/maxadis-formation](https://github.com/maxadis-formation)
-* **Dépôt Officiel du Projet :** [https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE](https://github.com/maxadis-formation/CENTRALE-DOMOTIQUE-ECLAIRAGE-MINUTERIE)
-
-> *« Vos avis et retours comptent énormément ! N'hésitez pas à nous écrire pour toute suggestion d'amélioration ou collaboration. »*
